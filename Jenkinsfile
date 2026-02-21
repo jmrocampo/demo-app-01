@@ -22,7 +22,7 @@ pipeline {
 
         stage('Build Docker Image') {
             steps {
-                sh 'docker build -t python-app:${BUILD_NUMBER} .'
+                sh 'docker build -f Dockerfile -t python-app:${BUILD_NUMBER} .'
             }
         }
     }
